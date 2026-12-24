@@ -1,0 +1,18 @@
+---
+import Img from "./Img.astro";
+import SpeakerCardBlue from "./svg/SpeakerCardBlue.astro";
+import SpeakerCardOrange from "./svg/SpeakerCardOrange.astro";
+
+interface Props {
+  name: string;
+  role: string;
+  strong?: boolean;
+  color: "blue" | "orange";
+  image: { name: string; width: string; fullWidth: number; sizes: string };
+  /** yPercent the card travels while its section scrolls (desktop only). */
+  parallax?: number;
+}
+const { name, role, strong, color, image, parallax } = Astro.props;
+---
+
+<div class="speaker-card" data-parallax={parallax}><Img {...image} variants={[500]} /><div class="code-embed w-embed">{color === "blue" ? <SpeakerCardBlue /> : <SpeakerCardOrange />}</div><div fc-glass-button="" class="speaker-name-container"><h3 class="_24r medium">{strong ? <strong>{name}</strong> : name}</h3><div class="_12">{role}</div></div></div>

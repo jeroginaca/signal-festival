@@ -1,0 +1,15 @@
+---
+import Img from "./Img.astro";
+import TwoCol from "./TwoCol.astro";
+
+interface Props {
+  image: { name: string; fullWidth: number };
+  lead: string;
+  heading: string;
+  text: string;
+  [attr: string]: any;
+}
+const { image, ...copy } = Astro.props;
+---
+
+<section class="for-section"><div class="w-layout-blockcontainer container w-container"><div class="for-col-container"><TwoCol {...copy} /><Img {...image} width="1440" variants={[500, 800, 1080, 1600, 2000]} sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" class="for-image" /></div></div></section>

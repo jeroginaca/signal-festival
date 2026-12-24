@@ -1,0 +1,10 @@
+---
+import Img from "./Img.astro";
+import Marquee from "./Marquee.astro";
+import TwoCol from "./TwoCol.astro";
+import { ticketItems } from "./tickets";
+
+const shared = { width: "586.5", sizes: "(max-width: 767px) 100vw, 587px" };
+---
+
+<section class="for-section"><div class="w-layout-blockcontainer container w-container"><div class="for-col-container"><TwoCol lead="Experience Signal live" heading="One day, one space" text="A carefully curated experience for those shaping culture." /><div class="experience-images"><Img {...shared} name="eperiencing" fullWidth={1173} variants={[500, 800]} class="experience-img" /><Img {...shared} name="laughing" fullWidth={1614} variants={[500, 800, 1080]} class="experience-img-2" /></div></div></div><Marquee items={ticketItems} divClass="experience-section" sectionClass="orange ex" /></section>

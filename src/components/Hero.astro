@@ -1,0 +1,13 @@
+---
+import Img from "./Img.astro";
+import Marquee from "./Marquee.astro";
+
+const items = [
+  { text: "Live performances", bold: true },
+  { text: "INSTALLATIONS", bold: true },
+  { text: "CONVERSATIONS" },
+  { text: "EXPERIMENTS" },
+];
+---
+
+<section class="hero-section"><div class="w-layout-blockcontainer container w-container"><div class="hero-content"><p class="hero-date">18<br />Oct<br />2026</p><h1 class="h1 hero-heading">The Creative Culture Festival</h1><Img name="hero" width="712" fullWidth={1424} variants={[500, 800, 1080]} sizes="(max-width: 767px) 100vw, 712px" class="hero-image" /></div></div><Marquee items={items} sectionClass="blue _1" wrapperClass="_40" /><Marquee items={items} divClass="_2" sectionClass="orange _2" wrapperClass="_40" /></section>

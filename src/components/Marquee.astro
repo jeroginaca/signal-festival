@@ -1,0 +1,18 @@
+---
+/** `items` is one pass of text; Webflow repeats the wrapper three times to loop. */
+interface Props {
+  items: { text: string; bold?: boolean }[];
+  divClass?: string;
+  sectionClass: string;
+  wrapperClass?: string;
+}
+const { items, divClass, sectionClass, wrapperClass } = Astro.props;
+---
+
+<div class:list={["marquee-div", divClass]}><section class:list={["marquee-section", sectionClass]}>{
+  [0, 1, 2].map(() => (
+    <div class:list={["marquee-wrapper", wrapperClass]}>{items.map(({ text, bold }) => (
+      <Fragment><div class="h4">{bold ? <strong class="bold-text">{text}</strong> : text}</div><div class="h4">-</div></Fragment>
+    ))}</div>
+  ))
+}</section></div>

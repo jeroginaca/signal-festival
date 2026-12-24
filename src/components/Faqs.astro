@@ -1,0 +1,30 @@
+---
+const faqs = [
+  {
+    q: "What type of event is Signal?",
+    a: "Signal is a contemporary festival focused on digital culture, design, music and emerging creative technologies. It brings together talks, live performances and immersive experiences in one shared space.",
+  },
+  {
+    q: "Is Signal suitable for non-tech backgrounds?",
+    a: "Absolutely. Signal is designed for curious minds, not specialists only. You don’t need a technical background to enjoy the talks, installations or performances — everything is curated to be accessible and inspiring.",
+  },
+  {
+    q: "What language are the sessions in?",
+    a: "Most sessions are held in English. Some talks or performances may be in Spanish, but English subtitles or summaries will be provided whenever possible.",
+  },
+  {
+    q: "Can I attend only part of the day?",
+    a: "Yes. You’re welcome to join for specific sessions or moments during the day. However, we recommend experiencing Signal as a whole to fully enjoy the atmosphere and program.",
+  },
+  {
+    q: "Are tickets refundable?",
+    a: "Tickets are non-refundable. If you can’t attend, you’re welcome to transfer your ticket to someone else — just make sure to update the attendee details in advance.",
+  },
+];
+---
+
+<section class="faqs"><div class="w-layout-blockcontainer container flex w-container"><div class="faqs-container"><div class="divider"></div><div class="faqs-heading"><h2 class="_24r">FAQs</h2><h3 class="_64r _600-width">Everything you need to know</h3></div><div class="question-container">{
+  faqs.map(({ q, a }, i) => (
+    <a href="#" class="link-block w-inline-block"><div class="question-block"><div class="faq-square">{i === 0 && <div class="text-block">.</div>}</div><div class="_24r">{q}</div></div><p style="display:none;opacity:0" class="_16r _600-width">{a}</p></a>
+  ))
+}</div></div></div></section>

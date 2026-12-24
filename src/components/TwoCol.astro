@@ -1,0 +1,12 @@
+---
+interface Props {
+  lead: string;
+  /** Heading HTML, so line breaks can be kept. */
+  heading: string;
+  text: string;
+  [attr: string]: any;
+}
+const { lead, heading, text, ...attrs } = Astro.props;
+---
+
+<div {...attrs} class="two-col"><div class="col-right"><p class="_40r">{lead}</p></div><div class="col-left"><h2 class="_96r" set:html={heading} /><p class="_40r">{text}</p></div></div>

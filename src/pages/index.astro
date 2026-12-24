@@ -1,0 +1,30 @@
+---
+import CallToAction from "../components/CallToAction.astro";
+import Experience from "../components/Experience.astro";
+import Faqs from "../components/Faqs.astro";
+import Footer from "../components/Footer.astro";
+import ForSection from "../components/ForSection.astro";
+import Hero from "../components/Hero.astro";
+import Logos from "../components/Logos.astro";
+import Nav from "../components/Nav.astro";
+import Speakers from "../components/Speakers.astro";
+import GlassFilter from "../components/svg/GlassFilter.astro";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Signal Festival"><div class="glass-button_svg-filter w-embed"><GlassFilter /></div><Nav /><div class="page-wrapper"><main class="page-main"><Hero /><div class="divider"></div><ForSection
+  two-col="animation"
+  image={{ name: "for-section", fullWidth: 2880 }}
+  lead="For people who"
+  heading="work, think &amp; create"
+  text="at the intersection of culture, creativity and technology."
+/><div class="divider"></div><Speakers /><CallToAction /><div class="divider"></div><ForSection
+  image={{ name: "image-black", fullWidth: 2558 }}
+  lead="Is not about"
+  heading="more<br/>content"
+  text="It’s about meaningful signal in a world full of noise."
+/><Logos /><div class="divider"></div><Experience /><Faqs /></main><Footer /></div></Layout>
+
+<script>
+  import "../scripts/interactions";
+</script>

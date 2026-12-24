@@ -1,0 +1,13 @@
+<svg>
+  <filter id="glass"
+          x="-1" y="-1" width="3" height="3"
+          filterUnits="objectBoundingBox"
+          primitiveUnits="objectBoundingBox">
+    <feTurbulence x="-0.5" y="-0.5" width="2" height="2"
+             preserveAspectRatio="none"
+             result="map" />
+    <feGaussianBlur in="SourceGraphic" stdDeviation="0.02" result="blur"/>
+    <feDisplacementMap in="blur" in2="map"
+                       scale="0.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>

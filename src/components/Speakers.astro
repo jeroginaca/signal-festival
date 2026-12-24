@@ -1,0 +1,24 @@
+---
+import SpeakerCard from "./SpeakerCard.astro";
+import TwoCol from "./TwoCol.astro";
+---
+
+<section class="speakers-section"><div class="w-layout-blockcontainer container w-container"><div class="for-col-container"><TwoCol lead="Signal brings together" heading="Artists, Technologists &amp; Creative Leaders" text="who are shaping how we experience culture today — and how we’ll experience it tomorrow." /></div><div class="speakers-container"><SpeakerCard
+  name="Hellen Lee"
+  role="SEO & Marketing"
+  color="blue"
+  image={{ name: "image-14", width: "290.5", fullWidth: 581, sizes: "(max-width: 479px) 100vw, 291px" }}
+/><SpeakerCard
+  name="David Green"
+  role="Content Creator"
+  color="orange"
+  image={{ name: "image-15", width: "343", fullWidth: 686, sizes: "(max-width: 479px) 100vw, 343px" }}
+  parallax={20}
+/><SpeakerCard
+  name="Carla Diaz"
+  strong
+  role="Modern Paintings"
+  color="blue"
+  image={{ name: "mask-group-1", width: "342", fullWidth: 684, sizes: "(max-width: 479px) 100vw, 342px" }}
+  parallax={45}
+/></div><div class="divider"></div></div></section>
